@@ -1,0 +1,228 @@
+{
+  "metadata": {
+    "description": "Aprende a tocar la guitarra a tu ritmo, con respuesta en tiempo real.",
+    "learning": "Aprendizaje",
+    "play": "Lección en marcha",
+    "practice": "Práctica libre",
+    "settings": "Ajustes",
+    "tools": "Herramientas",
+    "tuner": "Afinador"
+  },
+  "profile": {
+    "choose": "Elegir perfil",
+    "createTitle": "Crea tu perfil",
+    "name": "Nombre",
+    "nickname": "Nickname",
+    "birthDate": "Fecha de nacimiento",
+    "create": "Crear perfil",
+    "creating": "Creando…",
+    "back": "Volver",
+    "pickTitle": "¿Quién toca hoy?",
+    "new": "Nuevo perfil",
+    "close": "Cerrar"
+  },
+  "menu": {
+    "label": "Menú principal",
+    "learning": "Aprendizaje",
+    "practice": "Práctica libre",
+    "tools": "Herramientas",
+    "settings": "Ajustes"
+  },
+  "courses": {
+    "guitarra-clasica": "Guitarra clásica"
+  },
+  "coursePicker": {
+    "title": "Elige tu instrumento",
+    "percent": "{percent} %",
+    "completed": "del curso completado",
+    "lessons": "{completed} de {total} lecciones superadas",
+    "start": "Empezar",
+    "continue": "Continuar",
+    "review": "Repasar"
+  },
+  "timeline": {
+    "back": "Instrumentos",
+    "title": "Tu ruta",
+    "completed": "{completed} de {total} lecciones completadas.",
+    "position": "Estás en la fase {phase}, lección {lesson}.",
+    "phase": "Fase {number}: {title}",
+    "here": "Estás aquí",
+    "locked": "Bloqueada",
+    "available": "Disponible",
+    "done": "Completada",
+    "tests": "{passed} de {required} pruebas",
+    "comingSoon": "próximamente"
+  },
+  "intro": {
+    "lead": "Lección {number}. {summary}",
+    "theory": "Qué vas a aprender",
+    "goals": "Qué tienes que conseguir",
+    "planned": "Esta lección está planificada, pero todavía no se puede tocar.",
+    "next": "Siguiente",
+    "cancel": "Cancelar"
+  },
+  "player": {
+    "exercises": "Ejercicios de la lección",
+    "exit": "Salir",
+    "passedMark": "Superado",
+    "optional": "Es práctica: no hace falta superarlo para avanzar.",
+    "notCalibrated": "Aún no has calibrado el micrófono y aquí cuenta el ritmo. <link>Calíbralo en Ajustes</link>, tardas unos segundos.",
+    "connecting": "Conectando…",
+    "start": "Empezar",
+    "skip": "Saltar",
+    "micPermission": "El navegador te pedirá permiso para usar el micrófono. El sonido no sale de tu equipo.",
+    "nextExercise": "Siguiente ejercicio",
+    "repeat": "Repetir",
+    "backToPath": "Volver a la ruta",
+    "lessonDone": "Lección completada. ¡La siguiente ya está abierta!",
+    "checklistDone": "Todo en su sitio",
+    "passed": "¡Superado!",
+    "failed": "Casi. Otra vez.",
+    "score": "{percent} %",
+    "saving": "Guardando…",
+    "saved": "Resultado guardado."
+  },
+  "checks": {
+    "accuracy": "Aciertos: {value} % (mínimo {limit} %)",
+    "volumeSpread": "Variación de volumen: {value, number, ::.0} dB (máximo {limit, number} dB)",
+    "volumeSpreadNoData": "Variación de volumen: sin datos (máximo {limit, number} dB)",
+    "duration": "Tiempo: {value} s (máximo {limit} s)",
+    "durationNoData": "Tiempo: sin datos (máximo {limit} s)"
+  },
+  "stage": {
+    "tutor": "Tutor",
+    "instrument": "Instrumento",
+    "accuracy": "Acierto",
+    "accuracyValue": "{percent} %",
+    "progress": "Progreso"
+  },
+  "findString": {
+    "prompt": "¿Cuál se ilumina?",
+    "correct": "¡Esa es!",
+    "wrong": "Era la {string}.ª, {note}",
+    "detail": "Cuenta el primer intento",
+    "litString": "Cuerda iluminada: {string}.ª",
+    "stringLabel": "{string}.ª {note}"
+  },
+  "tuning": {
+    "time": "{elapsed} de {limit}",
+    "ready": "¡Lista para sonar!",
+    "wrongString": "¿Seguro que es la {string}.ª?",
+    "play": "Toca la {string}.ª, {note}"
+  },
+  "highway": {
+    "label": "Autopista de notas sobre las seis cuerdas",
+    "getReady": "Prepárate",
+    "hit": "¡Clavada!",
+    "retry": "¡Ahora sí!",
+    "early": "Pronto, {ms} ms",
+    "late": "Tarde, {ms} ms",
+    "miss": "Se escapó",
+    "wrong": "Sonó {played}, toca la {string}.ª",
+    "wrongNote": "Esa no era",
+    "streak": "Racha de {count}",
+    "waitMode": "{bpm} bpm, te espera",
+    "tempoMode": "{bpm} bpm, a tempo",
+    "paused": "En pausa",
+    "pause": "Pausa",
+    "resume": "Continuar"
+  },
+  "tools": {
+    "title": "Herramientas",
+    "tunerTitle": "Afinador",
+    "tunerDescription": "Toca una cuerda y ajústala hasta que la aguja se ponga en verde. Afinación estándar.",
+    "openTuner": "Abrir afinador"
+  },
+  "tuner": {
+    "title": "Afinador",
+    "back": "Herramientas",
+    "detect": "Detectar la cuerda",
+    "stop": "Parar",
+    "connecting": "Conectando…",
+    "enableMic": "Activar micrófono",
+    "idle": "Toca una cuerda",
+    "inTune": "¡Afinada!",
+    "flat": "Está baja: tensa la cuerda",
+    "sharp": "Está alta: afloja la cuerda",
+    "cents": "{value} cents",
+    "stringOrdinal": "{string}.ª",
+    "peg": "Cuerda {string}, {note}"
+  },
+  "library": {
+    "title": "Práctica libre",
+    "lead": "Esta es la librería. Muy pronto podrás tocar estas canciones; por ahora, échales un ojo.",
+    "songTitle": "Título",
+    "artist": "Autor",
+    "genre": "Género",
+    "year": "Año",
+    "instrument": "Instrumento",
+    "instruments": "Instrumentos",
+    "all": "Todos",
+    "count": "{visible} de {total} canciones",
+    "clearFilters": "Quitar filtros",
+    "empty": "Ninguna canción encaja con esos filtros. Prueba a quitar alguno."
+  },
+  "instruments": {
+    "guitarra": "Guitarra",
+    "bajo": "Bajo",
+    "bateria": "Batería",
+    "piano": "Piano",
+    "voz": "Voz"
+  },
+  "settings": {
+    "title": "Ajustes",
+    "saved": "Guardado.",
+    "playing": "Al tocar",
+    "noteNaming": "Nombre de las notas",
+    "latin": "Do, Re, Mi",
+    "american": "C, D, E",
+    "metronomeSound": "Metrónomo con sonido",
+    "metronomeNote": "Úsalo con auriculares con cable: por los altavoces, el micrófono lo confunde con tu guitarra."
+  },
+  "calibration": {
+    "title": "Calibrar micrófono y altavoces",
+    "intro": "El sonido tarda un poco en salir del altavoz y volver por el micrófono. Medimos ese retardo para juzgar tu ritmo con justicia. Dura unos 8 segundos.",
+    "avoidBluetooth": "<strong>Evita el Bluetooth.</strong> Añade mucho retardo y varía mientras tocas. Usa altavoces o auriculares con cable.",
+    "mic": "Micrófono",
+    "defaultMic": "Predeterminado del sistema",
+    "unnamedMic": "Micrófono {number}",
+    "prepare": "Pon el sonido por los altavoces, a volumen medio, y guarda silencio.",
+    "listening": "Escuchando…",
+    "calibrate": "Calibrar",
+    "recalibrate": "Volver a calibrar",
+    "silent": "El micrófono no ha oído los clics. Quita los auriculares, sube el volumen y acerca el micrófono al altavoz.",
+    "unstable": "La medida no es estable. Busca un sitio más silencioso y repite.",
+    "result": "Calibrado: {roundTrip} ms de retardo, con una variación de ±{spread} ms.",
+    "looksBluetooth": "«{mic}» parece Bluetooth. Cambia a un micrófono con cable o al del equipo.",
+    "highLatency": "Es un retardo alto. Si usas Bluetooth en la entrada o la salida, desconéctalo y repite.",
+    "manual": "Ajuste manual: {ms} ms",
+    "manualUnset": "Ajuste manual: sin calibrar",
+    "manualNote": "Si tus notas salen siempre «tarde» tocando bien, súbelo; si salen «pronto», bájalo."
+  },
+  "audioErrors": {
+    "blocked": "El navegador ha bloqueado el micrófono. Permite el acceso desde el icono de la barra de direcciones y vuelve a intentarlo.",
+    "notFound": "No se encuentra ningún micrófono. Conecta uno y vuelve a intentarlo.",
+    "inUse": "Otra aplicación está usando el micrófono. Ciérrala y vuelve a intentarlo.",
+    "insecure": "El micrófono solo funciona en localhost o con HTTPS.",
+    "unknown": "No se pudo iniciar el audio. Recarga la página y vuelve a intentarlo."
+  },
+  "actionErrors": {
+    "invalidFields": "Revisa los campos marcados.",
+    "profileGone": "Ese perfil ya no existe.",
+    "settingsNeedProfile": "Elige un perfil para guardar los ajustes.",
+    "invalidSettings": "Ajuste no válido.",
+    "settingsNotSaved": "No se pudo guardar. Vuelve a intentarlo.",
+    "progressNeedsProfile": "Elige un perfil para guardar tu progreso.",
+    "invalidResult": "Resultado no válido.",
+    "lessonLocked": "Esta lección sigue bloqueada.",
+    "resultNotSaved": "No se pudo guardar el resultado."
+  },
+  "fieldErrors": {
+    "nameRequired": "Escribe tu nombre.",
+    "nameTooLong": "Máximo 60 caracteres.",
+    "nicknameTooShort": "Mínimo 2 caracteres.",
+    "nicknameTooLong": "Máximo 20 caracteres.",
+    "nicknameTaken": "Ese nickname ya está cogido. Prueba con otro.",
+    "birthDateInvalid": "Indica una fecha válida."
+  }
+}

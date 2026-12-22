@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "title": "Entre dos aguas",
+  "artist": "Paco de Lucía",
+  "genre": "Flamenco",
+  "year": 1973,
+  "instruments": [
+    "guitarra",
+    "bajo"
+  ],
+  "mock": true
+}

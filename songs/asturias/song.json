@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "title": "Asturias (Leyenda)",
+  "artist": "Isaac Albéniz",
+  "genre": "Clásica",
+  "year": 1892,
+  "instruments": [
+    "guitarra",
+    "piano"
+  ],
+  "mock": true
+}

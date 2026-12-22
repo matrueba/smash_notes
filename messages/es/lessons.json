@@ -1,0 +1,189 @@
+{
+  "phases": {
+    "1": {
+      "title": "Primeros pasos",
+      "outcome": "Afinas, colocas las manos y tocas tus primeras melodías."
+    },
+    "2": {
+      "title": "Técnica y lectura",
+      "outcome": "Lees en primera posición, encadenas arpegios y cambias de acorde sin perder el pulso."
+    },
+    "3": {
+      "title": "Música real",
+      "outcome": "Tocas una pieza completa con dinámica y desbloqueas tus propias canciones."
+    }
+  },
+  "lessons": {
+    "l01": {
+      "title": "La guitarra, la postura y la afinación",
+      "summary": "Conoce tu guitarra, siéntate bien y déjala sonando como debe.",
+      "theory": [
+        "Partes de la guitarra: clavijero, mástil, trastes, boca, puente y caja.",
+        "Las cuerdas se cuentan de la más fina a la más gruesa.",
+        "Al aire, de la 1.ª a la 6.ª: Mi, Si, Sol, Re, La, Mi."
+      ],
+      "goals": [
+        "Afinar las 6 cuerdas a ±5 cents en menos de 3 minutos.",
+        "Reconocer 20 cuerdas al azar con un 90 % de aciertos."
+      ],
+      "exercises": {
+        "postura": {
+          "title": "Postura",
+          "description": "Revisa cada punto antes de tocar. Nadie te mira: sé sincero.",
+          "items": [
+            "La pierna izquierda está elevada (reposapiés o soporte).",
+            "El mástil sube a unos 45°.",
+            "Los hombros están relajados, sin encogerse.",
+            "La espalda está recta y la guitarra no se cae si sueltas las manos."
+          ]
+        },
+        "afinar": {
+          "title": "Afina las seis cuerdas",
+          "description": "Toca la cuerda indicada y gira su clavija hasta que se ponga en verde.",
+          "tips": [
+            "Toca la cuerda y déjala sonar.",
+            "Gira la clavija despacio, poco a poco.",
+            "Si te pasas, baja de más y vuelve a subir: la cuerda queda más estable."
+          ]
+        },
+        "reconocer": {
+          "title": "Reconoce las cuerdas",
+          "description": "Se ilumina una cuerda al azar: tócala al aire.",
+          "tips": [
+            "La 1.ª es la más fina, la que queda más cerca del suelo.",
+            "No hay prisa: mira, localiza y toca.",
+            "Cuenta el primer intento."
+          ]
+        }
+      }
+    },
+    "l02": {
+      "title": "La mano derecha: tirando y apoyando",
+      "summary": "Pon a trabajar los dedos i y m con un pulso firme.",
+      "theory": [
+        "Los dedos de la mano derecha: p (pulgar), i (índice), m (medio) y a (anular).",
+        "Apoyando: el dedo descansa en la cuerda siguiente. Suena con más cuerpo.",
+        "Tirando: el dedo sale hacia la palma sin tocar otra cuerda."
+      ],
+      "goals": [
+        "32 notas a 60 bpm con un 90 % a ±100 ms del pulso.",
+        "Volumen parejo: variación de 6 dB como máximo."
+      ],
+      "exercises": {
+        "alternar": {
+          "title": "Alterna i y m",
+          "description": "Una nota por cuerda. La autopista te espera: busca el sonido limpio.",
+          "tips": [
+            "Alterna siempre: i, m, i, m.",
+            "Mueve el dedo desde el nudillo, no la mano entera.",
+            "Prueba primero apoyando y luego tirando."
+          ]
+        },
+        "pulso": {
+          "title": "Mantén el pulso",
+          "description": "Cuatro notas por cuerda a 60 bpm. Ahora la autopista no espera.",
+          "tips": [
+            "Cuenta en voz alta: 1, 2, 3, 4.",
+            "Todas las notas con la misma fuerza.",
+            "Si fallas una, olvídala y sigue el pulso."
+          ]
+        }
+      }
+    },
+    "l03": {
+      "title": "La mano izquierda y las primeras notas",
+      "summary": "Pisa tus primeros trastes y que suenen limpios.",
+      "theory": [
+        "Dedos 1 a 4 de la mano izquierda, con el pulgar detrás del mástil.",
+        "La yema va justo detrás del traste.",
+        "Mi, Fa, Sol en la 1.ª cuerda y Si, Do, Re en la 2.ª."
+      ],
+      "goals": [
+        "24 notas al azar con un 90 % de aciertos.",
+        "Respuesta media inferior a 3 segundos."
+      ]
+    },
+    "l04": {
+      "title": "Ritmo y primeras melodías",
+      "summary": "Figuras, compases y tus dos primeras canciones.",
+      "theory": [
+        "Redonda, blanca, negra y corchea.",
+        "Compases de 2/4, 3/4 y 4/4.",
+        "Melodías: Himno a la alegría y Estrellita."
+      ],
+      "goals": [
+        "Una melodía de 8 compases a 70 bpm con un 85 % de notas a ±120 ms."
+      ]
+    },
+    "l05": {
+      "title": "Las cuerdas graves y el pulgar",
+      "summary": "Baja a los graves y empieza a leer sin mirar el mástil.",
+      "theory": [
+        "Notas de las cuerdas 4.ª a 6.ª en primera posición.",
+        "La guitarra suena una octava más grave de lo escrito."
+      ],
+      "goals": [
+        "30 notas leídas con un 90 % de aciertos en menos de 2 s de media.",
+        "Escala de Do mayor a 60 bpm con un 90 % correcto."
+      ]
+    },
+    "l06": {
+      "title": "Arpegios",
+      "summary": "Las notas de un acorde, una tras otra y sin tropezar.",
+      "theory": [
+        "Un arpegio son las notas de un acorde tocadas una tras otra.",
+        "La mano derecha está quieta: solo se mueven los dedos."
+      ],
+      "goals": [
+        "3 patrones a 80 bpm con un 90 % de notas a ±80 ms.",
+        "Volumen parejo: 6 dB como máximo."
+      ]
+    },
+    "l07": {
+      "title": "Acordes y dos voces",
+      "summary": "Seis acordes, cambios limpios y tus primeros ligados.",
+      "theory": [
+        "Mi menor, La menor, Do mayor, Sol mayor, Re mayor y Mi mayor.",
+        "Ligados ascendentes y descendentes."
+      ],
+      "goals": [
+        "6 acordes reconocidos seguidos.",
+        "8 cambios a 70 bpm sin perder más de un pulso."
+      ]
+    },
+    "l08": {
+      "title": "Escalas y segunda posición",
+      "summary": "Sube por el mástil sin que se note el cambio.",
+      "theory": [
+        "Do mayor y La menor en dos octavas.",
+        "El pulgar guía los cambios de posición."
+      ],
+      "goals": [
+        "Dos octavas de Do mayor a 80 bpm con un 95 % correcto y ningún corte."
+      ]
+    },
+    "l09": {
+      "title": "Estudios y expresión",
+      "summary": "Del susurro al estruendo: dinámica, timbre y vibrato.",
+      "theory": [
+        "Piano, forte, crescendo y diminuendo.",
+        "Timbre y vibrato."
+      ],
+      "goals": [
+        "Un estudio completo con un 85 % correcto y las dos dinámicas diferenciadas."
+      ]
+    },
+    "l10": {
+      "title": "Tu primera pieza completa",
+      "summary": "De memoria, de principio a fin. Tu primer concierto.",
+      "theory": [
+        "Aprende por secciones de 4 compases y únelas.",
+        "Repertorio: Lágrima, Estudio en Mi menor o Romance anónimo."
+      ],
+      "goals": [
+        "La pieza entera de memoria con un 85 % correcto y sin detenerte.",
+        "Desbloquea la importación de tus canciones."
+      ]
+    }
+  }
+}

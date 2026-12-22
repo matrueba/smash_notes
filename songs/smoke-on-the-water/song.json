@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "title": "Smoke on the Water",
+  "artist": "Deep Purple",
+  "genre": "Rock",
+  "year": 1972,
+  "instruments": [
+    "guitarra",
+    "bajo",
+    "bateria",
+    "piano",
+    "voz"
+  ],
+  "mock": true
+}

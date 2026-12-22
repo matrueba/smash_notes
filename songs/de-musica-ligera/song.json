@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "title": "De música ligera",
+  "artist": "Soda Stereo",
+  "genre": "Rock en español",
+  "year": 1990,
+  "instruments": [
+    "guitarra",
+    "bajo",
+    "bateria",
+    "voz"
+  ],
+  "mock": true
+}

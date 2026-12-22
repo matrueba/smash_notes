@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "title": "Seven Nation Army",
+  "artist": "The White Stripes",
+  "genre": "Rock",
+  "year": 2003,
+  "instruments": [
+    "guitarra",
+    "bateria",
+    "voz"
+  ],
+  "mock": true
+}

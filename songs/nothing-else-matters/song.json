@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "title": "Nothing Else Matters",
+  "artist": "Metallica",
+  "genre": "Metal",
+  "year": 1991,
+  "instruments": [
+    "guitarra",
+    "bajo",
+    "bateria",
+    "voz"
+  ],
+  "mock": true
+}

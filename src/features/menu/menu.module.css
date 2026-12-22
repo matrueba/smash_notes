@@ -1,0 +1,11 @@
+.menu { justify-content: center; max-width: none; padding: 0 clamp(1.2rem, 6vw, 7rem) 9vh; }
+.logo { justify-self: start; width: min(38rem, 82vw); margin: 0 0 3.2rem; }
+.logo img { display: block; width: 100%; height: auto; }
+.menu nav { display: grid; gap: 0.65rem; width: min(27rem, 100%); }
+.menu nav a { --fill: rgb(8 5 13 / 0.94); display: flex; align-items: center; gap: 1.3rem; padding: 0.8rem 1.6rem; font: 800 italic 1.75rem/1.1 var(--ui); text-decoration: none; transition: transform 0.14s; }
+.menu nav a:nth-child(n + 2) { width: 88%; }
+.menu nav svg { width: 1.8rem; height: 1.8rem; flex: none; }
+.menu nav a.main { padding-block: 1.25rem; font-size: 2.5rem; }
+/* Red marks the active option; at rest, Learning. */
+.menu nav a:hover, .menu nav a:focus-visible, .menu nav:not(:hover, :focus-within) a.main { --fill: var(--crimson); color: var(--ink); outline: 0; }
+.menu nav a:hover, .menu nav a:focus-visible { transform: translateX(12px); }

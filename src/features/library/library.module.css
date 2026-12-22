@@ -1,0 +1,10 @@
+.filters { display: grid; grid-template-columns: 1.4fr 1.4fr 1fr 0.8fr 1fr; gap: 0.9rem; margin-top: 1.6rem; }
+.count { display: flex; justify-content: space-between; align-items: center; min-height: 3.6rem; }
+.scroll { overflow-x: auto; background: var(--panel); border: 2px solid var(--line); border-radius: 4px; }
+.table { width: 100%; border-collapse: collapse; text-align: left; font-variant-numeric: tabular-nums; }
+.table th, .table td { padding: 0.8rem 1.1rem; border-bottom: 1px solid #2f1c40; }
+.table tr:last-child > * { border-bottom: 0; }
+.table thead th { font: 700 1.05rem var(--ui); color: var(--muted); }
+.table tbody th { font: 700 1.3rem/1.15 var(--ui); }
+.table tbody tr:hover { background: rgb(255 31 75 / 0.13); }
+@media (max-width: 900px) { .filters { grid-template-columns: 1fr 1fr; } .table { min-width: 44rem; } }

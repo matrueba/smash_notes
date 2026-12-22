@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "title": "Maneras de vivir",
+  "artist": "Leño",
+  "genre": "Rock en español",
+  "year": 1981,
+  "instruments": [
+    "guitarra",
+    "bajo",
+    "bateria",
+    "voz"
+  ],
+  "mock": true
+}

@@ -1,0 +1,4 @@
+.dots { display: flex; gap: 0.45rem; }
+.dots i { width: 0.85rem; height: 1rem; background: var(--line); mask: var(--pick); }
+.dots i[data-on="true"] { background: var(--crimson); }
+.ok { color: var(--ok); font-weight: 600; }

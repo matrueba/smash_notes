@@ -1,0 +1,10 @@
+.courses { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(30rem, 100%), 1fr)); gap: 1.2rem; margin-top: 1.8rem; }
+.course { display: flex; align-items: center; gap: 2rem; padding: 2rem; }
+.pick { display: grid; flex: none; width: 9rem; color: #33203f; }
+.pick > * { grid-area: 1 / 1; }
+.pick svg { display: block; width: 100%; height: auto; }
+.fill { color: var(--crimson); }
+.info { display: grid; gap: 0.5rem; justify-items: start; }
+.info :global(.btn) { margin-top: 0.7rem; }
+.percent { font: 800 3.4rem/1 var(--ui); font-variant-numeric: tabular-nums; }
+@media (max-width: 760px) { .course { gap: 1.2rem; padding: 1.4rem; } .pick { width: 5.5rem; } }

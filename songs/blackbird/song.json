@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "title": "Blackbird",
+  "artist": "The Beatles",
+  "genre": "Folk",
+  "year": 1968,
+  "instruments": [
+    "guitarra",
+    "voz"
+  ],
+  "mock": true
+}

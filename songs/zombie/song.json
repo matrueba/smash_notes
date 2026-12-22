@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "title": "Zombie",
+  "artist": "The Cranberries",
+  "genre": "Rock",
+  "year": 1994,
+  "instruments": [
+    "guitarra",
+    "bajo",
+    "bateria",
+    "voz"
+  ],
+  "mock": true
+}

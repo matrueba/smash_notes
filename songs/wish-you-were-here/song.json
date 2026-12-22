@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "title": "Wish You Were Here",
+  "artist": "Pink Floyd",
+  "genre": "Rock",
+  "year": 1975,
+  "instruments": [
+    "guitarra",
+    "bajo",
+    "bateria",
+    "piano",
+    "voz"
+  ],
+  "mock": true
+}
