@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { useTranslations } from "next-intl";
+import { BackLink } from "@/components/BackLink";
 import { Pick } from "@/components/Pick";
 import type { CourseSummary } from "@/server/queries";
 import css from "./courses.module.css";
@@ -10,6 +11,7 @@ export function CoursePicker({ courses }: { courses: CourseSummary[] }) {
   const tCourse = useTranslations("courses");
   return (
     <main>
+      <BackLink href="/" to="menu" />
       <h1>{t("title")}</h1>
       <ul className={css.courses}>
         {courses.map(({ id, completion, completed, total }) => {

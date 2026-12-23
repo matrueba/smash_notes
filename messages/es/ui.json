@@ -28,6 +28,12 @@
     "tools": "Herramientas",
     "settings": "Ajustes"
   },
+  "back": {
+    "menu": "Menú",
+    "instruments": "Instrumentos",
+    "path": "Tu ruta",
+    "tools": "Herramientas"
+  },
   "courses": {
     "guitarra-clasica": "Guitarra clásica"
   },
@@ -41,7 +47,6 @@
     "review": "Repasar"
   },
   "timeline": {
-    "back": "Instrumentos",
     "title": "Tu ruta",
     "completed": "{completed} de {total} lecciones completadas.",
     "position": "Estás en la fase {phase}, lección {lesson}.",
@@ -113,6 +118,7 @@
   "highway": {
     "label": "Autopista de notas sobre las seis cuerdas",
     "getReady": "Prepárate",
+    "noWebgl": "Activa WebGL en tu navegador para ver la autopista",
     "hit": "¡Clavada!",
     "retry": "¡Ahora sí!",
     "early": "Pronto, {ms} ms",
@@ -135,11 +141,9 @@
   },
   "tuner": {
     "title": "Afinador",
-    "back": "Herramientas",
     "detect": "Detectar la cuerda",
-    "stop": "Parar",
     "connecting": "Conectando…",
-    "enableMic": "Activar micrófono",
+    "retry": "Reintentar",
     "idle": "Toca una cuerda",
     "inTune": "¡Afinada!",
     "flat": "Está baja: tensa la cuerda",

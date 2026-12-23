@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { useTranslations } from "next-intl";
 import type { CourseId, LocalizedLesson, LocalizedPhase } from "@/domain/lessons";
+import { BackLink } from "@/components/BackLink";
 import { Pick } from "@/components/Pick";
 import type { LessonState } from "@/domain/progress";
 import css from "./timeline.module.css";
@@ -16,7 +17,7 @@ export function Timeline({ courseId, states, phases }: { courseId: CourseId; sta
   const current = states.find((s) => s.current);
   return (
     <main>
-      <Link href="/learning" className="back">← {t("back")}</Link>
+      <BackLink href="/learning" to="instruments" />
       <h1>{t("title")}</h1>
       <p className="lead">
         {tCourse(courseId)}. {t("completed", { completed, total: states.length })}

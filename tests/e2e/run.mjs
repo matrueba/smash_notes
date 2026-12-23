@@ -221,6 +221,12 @@ async function tempo(t) {
 
 async function pages(t) {
   await t.register("Paginas");
+  for (const [from, to] of [["/learning", "/"], ["/practice", "/"], ["/tools", "/"], ["/settings", "/"], ["/tools/tuner", "/tools"], ["/learning/guitarra-clasica", "/learning"], ["/learning/guitarra-clasica/l01", "/learning/guitarra-clasica"]]) {
+    await t.goto(from);
+    await t.page.click("main .back");
+    await t.page.waitForFunction((p) => location.pathname === p, { timeout: 8000 }, to);
+  }
+  check(true, "every screen has a way back to its parent");
   await t.goto("/practice");
   check((await t.page.$$("tbody tr")).length === 10, "10 songs in the library");
   await t.shot("practice");
@@ -234,8 +240,7 @@ async function pages(t) {
   await t.goto("/tools");
   await t.shot("tools");
   await t.click("Abrir afinador");
-  await t.click("Activar micrófono");
-  await t.page.waitForFunction(() => document.body.innerText.includes("Parar"));
+  await t.page.waitForFunction(() => location.pathname === "/tools/tuner" && !document.body.innerText.includes("Conectando")); // the microphone starts by itself
   await t.pluck(45.12, { dur: 2 });
   await sleep(900);
   check(/\+1[0-4] cents/.test(await t.text("cents")), `tuner: A at +12 cents, reads ${await t.text("cents")}`);

@@ -28,6 +28,7 @@ Crimson marks **one** important thing per screen. Green, amber and pink are rese
 ## Composition
 - The menu and backdrops get the spotlight; outside the menu the background is dimmed and the content takes over.
 - Learning screen: tutor and performance on top, fretboard below. It must be readable from a metre and a half away, with the guitar in your hands: large figures and warnings.
+- The highway and the tuner trace are seen in perspective: solid blocks with flat colors and ink outlines, no gradients or soft shadows. The headstock is a solid model shaded in a few hard steps. What has to be played now is always the closest and largest.
 - String 1 (the highest) goes on top. Colors per finger: p amber, i crimson, m violet, a turquoise.
 
 ## Motion

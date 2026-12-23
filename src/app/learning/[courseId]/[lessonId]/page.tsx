@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 import { getTranslations } from "next-intl/server";
+import { BackLink } from "@/components/BackLink";
 import { getCourse } from "@/domain/lessons";
 import { getLessonCatalog, getTimeline } from "@/server/queries";
 import css from "@/features/learning/intro.module.css";
@@ -24,6 +25,7 @@ export default async function LessonIntroPage({ params }: Props) {
   const t = await getTranslations("intro");
   return (
     <main>
+      <BackLink href={`/learning/${course.id}`} to="path" />
       <h1 className={css.title}>{lesson.title}</h1>
       <p className="lead">{t("lead", { number: lesson.number, summary: lesson.summary })}</p>
       <div className={css.columns}>

@@ -8,7 +8,7 @@ import { OPEN_STRINGS, STRING_NUMBERS, noteName, type NoteNaming } from "@/domai
 import type { Metrics } from "@/domain/progress";
 import type { Settings } from "@/domain/user";
 import { COUNT_IN_BEATS, HighwayGame, type NoteStatus } from "@/game/highway";
-import { drawHighway } from "@/game/highway-renderer";
+import { HighwayRenderer } from "@/game/highway-renderer";
 import { StageLayout, type Feedback } from "./StageLayout";
 
 interface Props { exercise: LocalizedExerciseOf<"highway">; engine: AudioEngine; settings: Settings; onFinish: (m: Metrics) => void }
@@ -16,11 +16,13 @@ interface Props { exercise: LocalizedExerciseOf<"highway">; engine: AudioEngine;
 /** What just happened. Stored as data and put into words on render, so the game loop does not depend on the language. */
 type StageEvent =
   | { type: "ready" }
+  | { type: "unsupported" }
   | { type: "played"; status: NoteStatus; string: number; deltaMs: number; midi: number }
   | { type: "expired"; status: NoteStatus };
 
 function describe(e: StageEvent, t: ReturnType<typeof useTranslations<"highway">>, naming: NoteNaming): Feedback {
   if (e.type === "ready") return { text: t("getReady"), tone: "idle" };
+  if (e.type === "unsupported") return { text: t("noWebgl"), tone: "bad" };
   if (e.type === "expired") return { text: e.status === "miss" ? t("miss") : t("wrongNote"), tone: "bad" };
   switch (e.status) {
     case "hit": return { text: t("hit"), tone: "ok" };
@@ -41,19 +43,26 @@ export function HighwayStage({ exercise, engine, settings, onFinish }: Props) {
   const [paused, setPaused] = useState(false);
 
   useEffect(() => {
-    const el = canvas.current!;
-    const g = el.getContext("2d")!;
     const { ctx } = engine;
     const game = new HighwayGame(exercise);
+    let renderer: HighwayRenderer;
+    try {
+      renderer = new HighwayRenderer(canvas.current!, game, {
+        labels: STRING_NUMBERS.map((s) => `${s} ${noteName(OPEN_STRINGS[s], settings.noteNaming)}`),
+        ui: getComputedStyle(document.body).getPropertyValue("--ui") || "sans-serif",
+        reducedMotion: matchMedia("(prefers-reduced-motion: reduce)").matches,
+      });
+    } catch {
+      // Without a picture there is nothing to play along with: say so instead of starting.
+      const notice = requestAnimationFrame(() => setLastEvent({ type: "unsupported" }));
+      return () => cancelAnimationFrame(notice);
+    }
     // In wait mode there is no steady tempo to click along with.
     const sound = settings.metronomeSound && game.mode === "tempo";
     const compensation = compensationSec({ ...settings, metronomeSound: sound });
     const start = ctx.currentTime + 0.2;
     const countIn = COUNT_IN_BEATS * game.beatSec;
     const beats = COUNT_IN_BEATS + game.notes.length;
-    const labels = STRING_NUMBERS.map((s) => `${s} ${noteName(OPEN_STRINGS[s], settings.noteNaming)}`);
-    const fonts = { ui: getComputedStyle(document.body).getPropertyValue("--ui") || "sans-serif" };
-    const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
     let nextClick = 0;
     let done = 0;
     let endedAt: number | null = null;
@@ -89,14 +98,8 @@ export function HighwayStage({ exercise, engine, settings, onFinish }: Props) {
         if (last) setLastEvent({ type: "expired", status: last.status });
         sync();
       }
-      const dpr = devicePixelRatio || 1;
-      const width = el.clientWidth, height = el.clientHeight;
-      if (el.width !== Math.round(width * dpr) || el.height !== Math.round(height * dpr)) {
-        el.width = Math.round(width * dpr); el.height = Math.round(height * dpr);
-      }
-      g.setTransform(dpr, 0, 0, dpr, 0, 0);
       // With sound, draw what is being heard right now, not what has just been scheduled.
-      drawHighway(g, game, { width, height, labels, fonts, reducedMotion, position: game.position - (sound ? engine.outputLatencyMs / 1000 : 0) });
+      renderer.render(game.position - (sound ? engine.outputLatencyMs / 1000 : 0));
       if (game.finished) {
         endedAt ??= ctx.currentTime;
         if (ctx.currentTime - endedAt > 0.8) { finish.current(game.metrics); return; }
@@ -113,6 +116,7 @@ export function HighwayStage({ exercise, engine, settings, onFinish }: Props) {
     return () => {
       cancelAnimationFrame(raf);
       off();
+      renderer.dispose();
       ctx.removeEventListener("statechange", onState);
       document.removeEventListener("visibilitychange", onHide);
       if (ctx.state === "suspended") void ctx.resume();

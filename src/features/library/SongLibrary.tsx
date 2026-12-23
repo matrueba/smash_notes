@@ -1,6 +1,7 @@
 "use client";
 import { useLocale, useTranslations } from "next-intl";
 import { useMemo, useState } from "react";
+import { BackLink } from "@/components/BackLink";
 import { EMPTY_FILTERS, INSTRUMENTS, filterSongs, type Song } from "@/domain/song";
 import css from "./library.module.css";
 
@@ -28,6 +29,7 @@ export function SongLibrary({ songs }: { songs: Song[] }) {
 
   return (
     <main>
+      <BackLink href="/" to="menu" />
       <h1>{t("title")}</h1>
       <p className="lead">{t("lead")}</p>
       <form className={css.filters} role="search" onSubmit={(e) => e.preventDefault()}>

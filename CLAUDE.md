@@ -21,7 +21,7 @@ Web app for learning to play the guitar: a horizontal highway of notes, a tutor 
 | `src/components` | Shared pieces: top bar, profile modal, background |
 | `src/server` | SQLite (Drizzle), queries, Server Actions and song reading |
 | `src/i18n` | Available languages, browser-based selection and catalogue loading (next-intl) |
-| `src/game` | Pure engines (highway, tuner) and the canvas drawing |
+| `src/game` | Pure engines (highway, tuner) and their drawing (Three.js) |
 | `src/audio` | Microphone → AudioWorklet → Worker → events |
 | `src/domain` | Pure rules: music, lessons, progress, songs, user |
 

@@ -1,6 +1,7 @@
 "use client";
 import { useTranslations } from "next-intl";
 import { useState } from "react";
+import { BackLink } from "@/components/BackLink";
 import type { Settings } from "@/domain/user";
 import { saveSettings, type ActionError } from "@/server/actions";
 import { CalibrationPanel } from "./CalibrationPanel";
@@ -22,6 +23,7 @@ export function SettingsForm({ settings }: { settings: Settings }) {
 
   return (
     <main>
+      <BackLink href="/" to="menu" />
       <h1>{t("title")}</h1>
       <p role="status" className={status && status !== "saved" ? "error" : "note"} style={{ minHeight: "1.6em", marginTop: "0.4rem" }}>{status && (status === "saved" ? t("saved") : tError(status))}</p>
       <div className="stack" style={{ marginTop: "0.6rem", maxWidth: "52rem" }}>

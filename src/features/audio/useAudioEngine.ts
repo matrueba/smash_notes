@@ -35,7 +35,8 @@ export function useAudioEngine() {
       setError(audioErrorCode(e));
       return null;
     } finally {
-      setStarting(false);
+      // Unless a newer start() is still under way.
+      if (!ref.current || ref.current === next) setStarting(false);
     }
   }, []);
 
